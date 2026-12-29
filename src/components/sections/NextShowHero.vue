@@ -167,6 +167,7 @@ const frames = computed(() => {
 @media (max-width: 820px) {
   .ap-hero__inner { grid-template-columns: 1fr !important; }
   .ap-hero__media { order: -1; }
+  .ap-marquee-hero__plate { position: static; max-width: none; margin-top: 0.9rem; }
 }
 
 /* The next-show plate: hairline card over the photo's lower-left corner. */

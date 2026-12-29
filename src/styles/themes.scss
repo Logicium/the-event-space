@@ -66,7 +66,8 @@
 [data-theme='studio'] .ap-events .ap-event-row__blurb { font-family: var(--ap-font-accent); font-style: italic; font-size: 1.02rem; color: var(--ap-ink-muted); }
 [data-theme='studio'] .ap-series .ap-series__grid { gap: 2px; }
 @media (max-width: 760px) {
-  [data-theme='studio'] .ap-marquee-hero .ap-marquee-hero__plate { right: 0.75rem; bottom: 0.75rem; }
+  /* a floating card on a phone-width photo covers the caption and half the picture: it joins the flow below */
+  [data-theme='studio'] .ap-marquee-hero .ap-marquee-hero__plate { position: static; max-width: none; margin-top: 0.9rem; }
 }
 
 /* ── Atlas · plate as a ledger card, rows as index entries ──────────── */
